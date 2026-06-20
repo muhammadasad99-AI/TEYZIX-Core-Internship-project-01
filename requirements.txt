@@ -1,0 +1,12 @@
+streamlit
+pandas
+scikit-learn
+spacy
+nltk
+pdfplumber
+python-docx
+plotly
+joblib
+pytesseract 
+pdf2image
+pillow
